@@ -1,0 +1,56 @@
+{
+  "source_repository": "XIII-MAX/task2-robot-agent-simulation",
+  "source_commit": "84b117b34b079816583ac5a2f2f86d10d4e88a11",
+  "snapshot_date": "2026-11-26",
+  "files": [
+    {
+      "path": "web/atlas.css",
+      "source_path": "closed_loop_v8/web_console/atlas.css",
+      "sha256": "2ec674b504f1014d762f276b8a2b8656282c590b12e489c96b9bbfff0e2c73ed",
+      "remote_baseline_blob": "a1425b251882c23fba4ffc4b91c0e37faaf2cb1e"
+    },
+    {
+      "path": "web/atlas.js",
+      "source_path": "closed_loop_v8/web_console/atlas.js",
+      "sha256": "5287c54e058259f958bbc53bbe47900292850f4972e74ceb082b59d612ac0142",
+      "remote_baseline_blob": "6cfd73ab646a5c0066b7bf8e0936e6a71770293b"
+    },
+    {
+      "path": "web/console.css",
+      "source_path": "closed_loop_v8/web_console/console.css",
+      "sha256": "a5a91cb142cba45658e4d58127825681c04b6568a732f0543ee27a397872deae",
+      "remote_baseline_blob": "0f0ddf35bce0417f12b3ce183b22f8bb93b3a756"
+    },
+    {
+      "path": "web/console.js",
+      "source_path": "closed_loop_v8/web_console/console.js",
+      "sha256": "bce5150fdb86d82e0b643e57a96fc4cd0388c74965ab78e9654504503b4a5c4f",
+      "remote_baseline_blob": "42f66cbe255622814e8c0e7e6a876f1bb8235d52"
+    },
+    {
+      "path": "web/index.html",
+      "source_path": "closed_loop_v8/web_console/index.html",
+      "sha256": "ed2e506186f4ef3569753cf36336f4022a0e5e645392ac653d09ea4177fe20d5",
+      "remote_baseline_blob": "7453e340456129677f87d82548d0eaef6d61e056"
+    },
+    {
+      "path": "reference/legacy-maintenance/maintenance.css",
+      "source_path": "closed_loop_v8/web_console/maintenance.css",
+      "sha256": "edbc2b3f30a8846c9e5fca22fc6d02c0e5ff3eac9773aac578f3645428016e20",
+      "remote_baseline_blob": "9ca0301a881b6a1eb8bd75c695e2d81b4bd57db3"
+    },
+    {
+      "path": "reference/legacy-maintenance/maintenance.html",
+      "source_path": "closed_loop_v8/web_console/maintenance.html",
+      "sha256": "e7bbab91fe46bdaef2cf5e957b72cc1c9f2eb24224be1f987ce625dd509eb5a3",
+      "remote_baseline_blob": "5570301f5a28bb688a7e40b336408168139f836e"
+    },
+    {
+      "path": "reference/legacy-maintenance/maintenance.js",
+      "source_path": "closed_loop_v8/web_console/maintenance.js",
+      "sha256": "17b83be90b4645a4ed1ee4308fea32618a10ff1ef812812dabe560cc01c09bc4",
+      "remote_baseline_blob": "6b42540b131a798dea866e6304bf43f330ad5110"
+    }
+  ],
+  "source_snapshot": "Local ATLAS working tree, 2026-11-26; remote commit is baseline only"
+}

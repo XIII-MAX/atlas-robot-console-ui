@@ -1,0 +1,1255 @@
+{
+  "phase": "running",
+  "mode": "live",
+  "mission": "Mock：空地协作巡检，UI 开发预览",
+  "run_id": "platform_mock_ui",
+  "actors": {
+    "U1": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "U-C00",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-U1"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "U1",
+        "phase": "searching",
+        "search": {
+          "goal": "U-C00",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "G1": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "G-C00",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-G1"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "G1",
+        "phase": "searching",
+        "search": {
+          "goal": "G-C00",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "U2": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "U-C01",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-U2"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "U2",
+        "phase": "searching",
+        "search": {
+          "goal": "U-C01",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "G2": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "G-C01",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-G2"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "G2",
+        "phase": "searching",
+        "search": {
+          "goal": "G-C01",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "U3": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "U-C02",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-U3"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "U3",
+        "phase": "searching",
+        "search": {
+          "goal": "U-C02",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "G3": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "G-C02",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-G3"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "G3",
+        "phase": "searching",
+        "search": {
+          "goal": "G-C02",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "U4": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "U-C03",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-U4"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "U4",
+        "phase": "searching",
+        "search": {
+          "goal": "U-C03",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "G4": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "G-C03",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-G4"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "G4",
+        "phase": "searching",
+        "search": {
+          "goal": "G-C03",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "U5": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "U-C04",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-U5"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "U5",
+        "phase": "searching",
+        "search": {
+          "goal": "U-C04",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    },
+    "G5": {
+      "received": true,
+      "received_at": 0.0,
+      "pending": false,
+      "task": {
+        "task_id": "G-C04",
+        "mission": "Mock 分区巡检",
+        "instruction": "按分区巡检并回传同组机器人。"
+      },
+      "decision": {
+        "sim_time": 118.0,
+        "explanation": "Mock：前往下一巡检分区并回报同组机器人。",
+        "model_receipt": {
+          "provider": "MOCK",
+          "response_id": "mock-G5"
+        }
+      },
+      "action": {
+        "skill": "search",
+        "status": "running",
+        "sim_time": 118.0,
+        "args": {}
+      },
+      "cooperation": {
+        "id": "G5",
+        "phase": "searching",
+        "search": {
+          "goal": "G-C04",
+          "own_visits": 2
+        }
+      },
+      "operator_available": true
+    }
+  },
+  "images": {
+    "overview": "/mock-assets/scene.svg",
+    "U1": "/mock-assets/scene.svg",
+    "G1": "/mock-assets/scene.svg",
+    "U2": "/mock-assets/scene.svg",
+    "G2": "/mock-assets/scene.svg",
+    "U3": "/mock-assets/scene.svg",
+    "G3": "/mock-assets/scene.svg",
+    "U4": "/mock-assets/scene.svg",
+    "G4": "/mock-assets/scene.svg",
+    "U5": "/mock-assets/scene.svg",
+    "G5": "/mock-assets/scene.svg"
+  },
+  "frame": {
+    "sim_time": 120.0,
+    "agents": {
+      "U1": {
+        "position": [
+          -24,
+          12,
+          8
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "aerial"
+      },
+      "G1": {
+        "position": [
+          -24,
+          -12,
+          0
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "ground"
+      },
+      "U2": {
+        "position": [
+          -12,
+          12,
+          8
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "aerial"
+      },
+      "G2": {
+        "position": [
+          -12,
+          -12,
+          0
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "ground"
+      },
+      "U3": {
+        "position": [
+          0,
+          12,
+          8
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "aerial"
+      },
+      "G3": {
+        "position": [
+          0,
+          -12,
+          0
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "ground"
+      },
+      "U4": {
+        "position": [
+          12,
+          12,
+          8
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "aerial"
+      },
+      "G4": {
+        "position": [
+          12,
+          -12,
+          0
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "ground"
+      },
+      "U5": {
+        "position": [
+          24,
+          12,
+          8
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "aerial"
+      },
+      "G5": {
+        "position": [
+          24,
+          -12,
+          0
+        ],
+        "velocity": [
+          0.2,
+          0,
+          0
+        ],
+        "kind": "ground"
+      }
+    },
+    "camera": {
+      "eye": [
+        70,
+        -85,
+        90
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "resolution": [
+        1280,
+        720
+      ],
+      "focal_mm": 18
+    },
+    "search_mission": {
+      "sectors": [
+        {
+          "id": "U-C00",
+          "kind": "aerial",
+          "position": [
+            -32,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "U-C01",
+          "kind": "aerial",
+          "position": [
+            -16,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "U-C02",
+          "kind": "aerial",
+          "position": [
+            0,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "U-C03",
+          "kind": "aerial",
+          "position": [
+            16,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "U-C04",
+          "kind": "aerial",
+          "position": [
+            32,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "U-C05",
+          "kind": "aerial",
+          "position": [
+            -32,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "U-C06",
+          "kind": "aerial",
+          "position": [
+            -16,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "U-C07",
+          "kind": "aerial",
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "U-C08",
+          "kind": "aerial",
+          "position": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "U-C09",
+          "kind": "aerial",
+          "position": [
+            32,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "G-C00",
+          "kind": "ground",
+          "position": [
+            -32,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "G-C01",
+          "kind": "ground",
+          "position": [
+            -16,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "G-C02",
+          "kind": "ground",
+          "position": [
+            0,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "G-C03",
+          "kind": "ground",
+          "position": [
+            16,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "G-C04",
+          "kind": "ground",
+          "position": [
+            32,
+            -18,
+            0
+          ]
+        },
+        {
+          "id": "G-C05",
+          "kind": "ground",
+          "position": [
+            -32,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "G-C06",
+          "kind": "ground",
+          "position": [
+            -16,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "G-C07",
+          "kind": "ground",
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "G-C08",
+          "kind": "ground",
+          "position": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "G-C09",
+          "kind": "ground",
+          "position": [
+            32,
+            0,
+            0
+          ]
+        }
+      ],
+      "total": 20,
+      "visited_count": 8,
+      "visited": {
+        "U-C00": {
+          "actor": "U1",
+          "sim_time": 80.0
+        },
+        "U-C01": {
+          "actor": "G1",
+          "sim_time": 81.0
+        },
+        "U-C02": {
+          "actor": "U2",
+          "sim_time": 82.0
+        },
+        "U-C03": {
+          "actor": "G2",
+          "sim_time": 83.0
+        },
+        "U-C04": {
+          "actor": "U3",
+          "sim_time": 84.0
+        },
+        "U-C05": {
+          "actor": "G3",
+          "sim_time": 85.0
+        },
+        "U-C06": {
+          "actor": "U4",
+          "sim_time": 86.0
+        },
+        "U-C07": {
+          "actor": "G4",
+          "sim_time": 87.0
+        }
+      },
+      "trails": {
+        "U1": [
+          [
+            -34,
+            12
+          ],
+          [
+            -24,
+            12
+          ]
+        ],
+        "G1": [
+          [
+            -34,
+            -12
+          ],
+          [
+            -24,
+            -12
+          ]
+        ],
+        "U2": [
+          [
+            -22,
+            12
+          ],
+          [
+            -12,
+            12
+          ]
+        ],
+        "G2": [
+          [
+            -22,
+            -12
+          ],
+          [
+            -12,
+            -12
+          ]
+        ],
+        "U3": [
+          [
+            -10,
+            12
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "G3": [
+          [
+            -10,
+            -12
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "U4": [
+          [
+            2,
+            12
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "G4": [
+          [
+            2,
+            -12
+          ],
+          [
+            12,
+            -12
+          ]
+        ],
+        "U5": [
+          [
+            14,
+            12
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "G5": [
+          [
+            14,
+            -12
+          ],
+          [
+            24,
+            -12
+          ]
+        ]
+      }
+    },
+    "cooperation_mission": {
+      "phase": "searching",
+      "roles": {},
+      "metrics": {},
+      "paired_patrol": {
+        "pairs": [
+          {
+            "id": "P1",
+            "air": "U1",
+            "ground": "G1",
+            "position": [
+              -24,
+              0,
+              0
+            ],
+            "air_report": {
+              "sim_time": 90
+            },
+            "ground_arrival": {
+              "sim_time": 100
+            },
+            "ground_report": {
+              "sim_time": 110
+            }
+          },
+          {
+            "id": "P2",
+            "air": "U2",
+            "ground": "G2",
+            "position": [
+              -12,
+              0,
+              0
+            ],
+            "air_report": {
+              "sim_time": 90
+            },
+            "ground_arrival": {
+              "sim_time": 100
+            },
+            "ground_report": {
+              "sim_time": 110
+            }
+          },
+          {
+            "id": "P3",
+            "air": "U3",
+            "ground": "G3",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "air_report": {
+              "sim_time": 90
+            },
+            "ground_arrival": {
+              "sim_time": 100
+            },
+            "ground_report": {
+              "sim_time": 110
+            }
+          },
+          {
+            "id": "P4",
+            "air": "U4",
+            "ground": "G4",
+            "position": [
+              12,
+              0,
+              0
+            ],
+            "air_report": {
+              "sim_time": 90
+            },
+            "ground_arrival": {
+              "sim_time": 100
+            },
+            "ground_report": {
+              "sim_time": 110
+            }
+          },
+          {
+            "id": "P5",
+            "air": "U5",
+            "ground": "G5",
+            "position": [
+              24,
+              0,
+              0
+            ],
+            "air_report": {
+              "sim_time": 90
+            },
+            "ground_arrival": {
+              "sim_time": 100
+            },
+            "ground_report": {
+              "sim_time": 110
+            }
+          }
+        ],
+        "confirmed": 5,
+        "total": 5
+      },
+      "vision": {
+        "phase": "patrolling"
+      }
+    }
+  },
+  "scene": {
+    "scene_id": "scene_002",
+    "scene_label": "ATLAS · 合成预览场景",
+    "bounds": [
+      -50,
+      50,
+      -40,
+      40
+    ],
+    "scene_scale_note": "Mock 坐标，仅用于界面开发，不是实测场景。",
+    "camera_eye": [
+      70,
+      -85,
+      90
+    ],
+    "camera_target": [
+      0,
+      0,
+      0
+    ],
+    "resolution": [
+      1280,
+      720
+    ],
+    "vision_maintenance": true,
+    "cooperation": {
+      "patrol_only": true,
+      "hold_seconds": 10,
+      "exploration": {
+        "sectors": [
+          {
+            "id": "U-C00",
+            "kind": "aerial",
+            "position": [
+              -32,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "U-C01",
+            "kind": "aerial",
+            "position": [
+              -16,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "U-C02",
+            "kind": "aerial",
+            "position": [
+              0,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "U-C03",
+            "kind": "aerial",
+            "position": [
+              16,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "U-C04",
+            "kind": "aerial",
+            "position": [
+              32,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "U-C05",
+            "kind": "aerial",
+            "position": [
+              -32,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "U-C06",
+            "kind": "aerial",
+            "position": [
+              -16,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "U-C07",
+            "kind": "aerial",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "U-C08",
+            "kind": "aerial",
+            "position": [
+              16,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "U-C09",
+            "kind": "aerial",
+            "position": [
+              32,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "G-C00",
+            "kind": "ground",
+            "position": [
+              -32,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "G-C01",
+            "kind": "ground",
+            "position": [
+              -16,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "G-C02",
+            "kind": "ground",
+            "position": [
+              0,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "G-C03",
+            "kind": "ground",
+            "position": [
+              16,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "G-C04",
+            "kind": "ground",
+            "position": [
+              32,
+              -18,
+              0
+            ]
+          },
+          {
+            "id": "G-C05",
+            "kind": "ground",
+            "position": [
+              -32,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "G-C06",
+            "kind": "ground",
+            "position": [
+              -16,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "G-C07",
+            "kind": "ground",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "G-C08",
+            "kind": "ground",
+            "position": [
+              16,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "G-C09",
+            "kind": "ground",
+            "position": [
+              32,
+              0,
+              0
+            ]
+          }
+        ],
+        "patrol_pairs": [
+          {
+            "id": "P1",
+            "air": "U1",
+            "ground": "G1",
+            "position": [
+              -24,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "P2",
+            "air": "U2",
+            "ground": "G2",
+            "position": [
+              -12,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "P3",
+            "air": "U3",
+            "ground": "G3",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "P4",
+            "air": "U4",
+            "ground": "G4",
+            "position": [
+              12,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "P5",
+            "air": "U5",
+            "ground": "G5",
+            "position": [
+              24,
+              0,
+              0
+            ]
+          }
+        ],
+        "mission_bounds": [
+          -50,
+          50,
+          -40,
+          40
+        ],
+        "ground_bounds": [
+          [
+            -45,
+            -35
+          ],
+          [
+            45,
+            35
+          ]
+        ],
+        "supported_ground_area": 6300
+      }
+    }
+  },
+  "tasks": {},
+  "communications": [
+    {
+      "id": "mock-handoff",
+      "sim_time": 118.0,
+      "source": "U1",
+      "destination": "G1",
+      "recipients": [
+        "G1"
+      ],
+      "kind": "patrol_report",
+      "text": "Mock：分区已巡检，请前往复核。"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_002",
+      "label": "合成 UI 预览",
+      "available": true,
+      "default": true,
+      "description": "不连接仿真，不调用模型。"
+    }
+  ],
+  "startup": {},
+  "accepted_recording": null,
+  "recorded_view": false,
+  "duration": 120.0,
+  "replay": false,
+  "viewer_available": true,
+  "worker_alive": true,
+  "decision_count": 10,
+  "providers": [
+    "MOCK"
+  ],
+  "verified": false,
+  "summary": {},
+  "patrol": {},
+  "events": []
+}

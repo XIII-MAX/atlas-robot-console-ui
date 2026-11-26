@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#18252c"/><defs><pattern id="grid" width="80" height="60" patternUnits="userSpaceOnUse"><path d="M80 0H0V60" fill="none" stroke="#34444e"/></pattern></defs>
+<rect width="1280" height="720" fill="url(#grid)"/><path d="M0 390H1280M640 0V720" stroke="#4e5e67" stroke-width="100"/>
+<g fill="#2c3c45" stroke="#6a7b85"><rect x="100" y="100" width="350" height="180"/><rect x="810" y="100" width="350" height="180"/><rect x="100" y="500" width="350" height="150"/><rect x="810" y="500" width="350" height="150"/></g>
+<g fill="#d4e6ed"><circle cx="500" cy="350" r="8"/><circle cx="700" cy="400" r="8"/><circle cx="600" cy="260" r="8"/></g>
+<text x="48" y="60" fill="#e6c878" font-family="sans-serif" font-size="24">MOCK / SYNTHETIC UI FIXTURE</text><text x="48" y="690" fill="#a6b9c3" font-family="sans-serif" font-size="18">No simulator · No live sensors · No model calls</text></svg>
